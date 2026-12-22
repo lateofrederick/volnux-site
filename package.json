@@ -9,7 +9,8 @@
   "scripts": {
     "dev": "vite",
     "docs:sync": "node scripts/sync-docs.mjs",
-    "build": "npm run docs:sync && vue-tsc -b && vite build",
+    "docs:search": "node scripts/generate-docs-search.mjs",
+    "build": "npm run docs:sync && npm run docs:search && vue-tsc -b && vite build",
     "build:netlify": "node scripts/netlify-build.mjs",
     "dev:eventhub": "npm run dev -w @volnux/eventhub-app",
     "dev:mesh": "npm run dev -w @volnux/mesh-runtime-app",
@@ -21,6 +22,7 @@
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs,.ts,.tsx,.cts,.mts --fix --ignore-path .gitignore"
   },
   "dependencies": {
+    "minisearch": "^7.2.0",
     "pako": "^2.1.0",
     "vue": "^3.5.13",
     "vue-router": "^4.5.0"
