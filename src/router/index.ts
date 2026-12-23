@@ -12,7 +12,7 @@ import ProductPlaceholderView from '@/views/ProductPlaceholderView.vue'
 const routes: RouteRecordRaw[] = [
   { path: '/', name: 'home', component: HomeView, meta: { title: 'Volnux — The Workflow Operating System' } },
   {
-    path: '/docs',
+    path: '/docs/:slug?',
     name: 'docs',
     component: () => import('@/views/DocsView.vue'),
     meta: { title: 'Documentation — Volnux' },
