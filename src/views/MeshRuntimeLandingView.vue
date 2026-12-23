@@ -140,45 +140,48 @@ pypi:Extract@v2.1[node="accra-dw"]
               </div>
 
               <div class="relative flex min-h-[260px] items-center justify-center bg-white p-4 dark:bg-zinc-950">
-                <svg class="h-[240px] w-full max-w-[420px]" viewBox="0 0 400 260">
+                <svg class="h-[240px] w-full max-w-[440px]" viewBox="0 0 420 260">
                   <!-- Peer edges -->
                   <g class="stroke-zinc-300 dark:stroke-zinc-700" stroke-width="1.25" stroke-dasharray="4 4">
-                    <line x1="75" y1="75" x2="200" y2="55" />
-                    <line x1="200" y1="55" x2="325" y2="85" />
-                    <line x1="75" y1="75" x2="140" y2="175" />
-                    <line x1="200" y1="55" x2="275" y2="190" />
-                    <line x1="325" y1="85" x2="275" y2="190" />
-                    <line x1="140" y1="175" x2="275" y2="190" />
-                    <line x1="140" y1="175" x2="55" y2="215" />
-                    <line x1="325" y1="85" x2="365" y2="165" />
+                    <line x1="80" y1="75" x2="205" y2="55" />
+                    <line x1="205" y1="55" x2="330" y2="85" />
+                    <line x1="80" y1="75" x2="145" y2="170" />
+                    <line x1="205" y1="55" x2="275" y2="185" />
+                    <line x1="330" y1="85" x2="275" y2="185" />
+                    <line x1="145" y1="170" x2="275" y2="185" />
+                    <line x1="145" y1="170" x2="60" y2="212" />
+                    <line x1="275" y1="185" x2="365" y2="165" />
+                    <line x1="330" y1="85" x2="365" y2="165" />
                   </g>
 
                   <!-- Animated packets -->
                   <circle r="2.5" class="fill-emerald-500">
-                    <animateMotion dur="3.5s" repeatCount="indefinite" path="M75,75 L200,55 L325,85" />
+                    <animateMotion dur="3.5s" repeatCount="indefinite" path="M80,75 L205,55 L330,85" />
                   </circle>
                   <circle r="2.5" class="fill-emerald-500">
-                    <animateMotion dur="4.2s" repeatCount="indefinite" path="M140,175 L275,190 L365,165 L325,85" />
+                    <animateMotion dur="4.2s" repeatCount="indefinite" path="M145,170 L275,185 L365,165 L330,85" />
                   </circle>
 
                   <!-- Peer nodes -->
                   <g class="fill-zinc-900 stroke-white dark:fill-zinc-100 dark:stroke-zinc-950" stroke-width="2">
-                    <circle cx="75" cy="75" r="7" />
-                    <circle cx="200" cy="55" r="7" />
-                    <circle cx="325" cy="85" r="7" />
-                    <circle cx="140" cy="175" r="7" />
-                    <circle cx="275" cy="190" r="7" />
-                    <circle cx="55" cy="215" r="5" />
-                    <circle cx="365" cy="165" r="5" />
+                    <circle cx="80" cy="75" r="6.5" />
+                    <circle cx="205" cy="55" r="6.5" />
+                    <circle cx="330" cy="85" r="6.5" />
+                    <circle cx="145" cy="170" r="6.5" />
+                    <circle cx="275" cy="185" r="6.5" />
+                    <circle cx="60" cy="212" r="6" />
+                    <circle cx="365" cy="165" r="6" />
                   </g>
 
                   <!-- Node labels -->
                   <g class="fill-zinc-500 font-mono text-[9.5px] dark:fill-zinc-400" text-anchor="middle">
-                    <text x="75" y="61">accra-dw</text>
-                    <text x="200" y="41">lagos-api</text>
-                    <text x="325" y="71">nairobi-etl</text>
-                    <text x="140" y="196">gpu-cluster</text>
-                    <text x="275" y="211">celery-pool</text>
+                    <text x="80" y="60">accra-dw</text>
+                    <text x="205" y="40">lagos-api</text>
+                    <text x="330" y="70">nairobi-etl</text>
+                    <text x="145" y="191">gpu-cluster</text>
+                    <text x="275" y="206">celery-pool</text>
+                    <text x="60" y="232">eu-edge</text>
+                    <text x="365" y="185">sg-worker</text>
                   </g>
                 </svg>
               </div>
